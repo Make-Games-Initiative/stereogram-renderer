@@ -1,0 +1,13 @@
+/target/
+**/*.rs.bk
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+venv/
+
+# Face-mask tool inputs, outputs and downloaded model
+*.mp4
+output/
+scripts/face_landmarker.task
